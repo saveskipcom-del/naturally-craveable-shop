@@ -6,7 +6,10 @@
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ELWDRG4J22"></script>
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-ELWDRG4J22');</script>
-<meta name="theme-color" content="#315d45">
+<meta name="theme-color" content="#1d4a2e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -28,52 +31,53 @@
 <meta name="twitter:image" content="https://cravbook.com/assets/cover-900.jpg">
 <style>
 :root{
- --ink:#24352c;--muted:#68766d;--green:#315d45;--green2:#47765a;--sage:#e8eee5;
- --cream:#fbf8f1;--paper:#fffdf8;--peach:#f4e2d2;--line:#e7e4da;--gold:#b78b51;
- --shadow:0 18px 55px rgba(37,55,43,.10);--radius:24px;--max:1160px
+ --ink:#1a1a1a;--muted:#5a5a5a;--green:#1d4a2e;--green2:#0e8a5f;--emerald:#0e8a5f;--sage:#f5f7f0;--sage2:#eff3e6;
+ --cream:#ffffff;--paper:#ffffff;--peach:#f4e2d2;--line:#e7e4da;--gold:#b78b51;--mint:#e7f4ec;--olive:#2a3319;--olive2:#6b7c2e;
+ --shadow:0 18px 55px rgba(29,74,46,.10);--radius:16px;--max:1160px
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
 a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
 .announcement{background:var(--green);color:#fff;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.08em}
-header{position:sticky;top:0;z-index:20;background:rgba(251,248,241,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,228,218,.8)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-family:Georgia,serif;font-size:22px;letter-spacing:-.7px;font-weight:700}.logo span{color:var(--green2)}
+header{position:sticky;top:0;z-index:20;background:#fff;backdrop-filter:blur(14px);border-bottom:1px solid rgba(231,228,218,.8)}
+.nav{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.nav .logo{grid-column:2;grid-row:1}.navlinks{grid-column:1;grid-row:1;justify-self:start}.navcta{grid-column:3;grid-row:1;justify-self:end}
+.logo{font-family:Georgia,serif;font-size:20px;letter-spacing:.14em;font-weight:700;text-transform:uppercase}.logo span{color:var(--green)}
 .navlinks{display:flex;gap:28px;color:#59675e;font-size:13px}.navlinks a:hover{color:var(--green)}
-.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;background:var(--green);color:white;padding:14px 23px;font-weight:700;font-size:13px;letter-spacing:.02em;transition:.2s;cursor:pointer}
+.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;background:var(--green);color:white;padding:14px 23px;font-weight:700;font-size:13px;letter-spacing:.02em;transition:.2s;cursor:pointer}
 .navcta:hover,.btn:hover{background:#244b35;transform:translateY(-1px)}.btn.secondary{background:transparent;color:var(--green);border:1px solid #b9c8bb}.btn.light{background:#fff;color:var(--green)}
 .btn-buy{width:100%;margin-top:14px}
 .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--green2)}
-.hero{padding:76px 0 72px;overflow:hidden;background:radial-gradient(circle at 78% 34%,#f0e5d6 0,transparent 34%),var(--cream)}
+.hero{padding:64px 0 72px;overflow:hidden;background:radial-gradient(circle at 22% 30%,#eff3e6 0,transparent 38%),#fff}
 .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
-h1,h2,h3,p{margin-top:0}h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.045em}
-h1{font-size:clamp(44px,5.6vw,72px);line-height:1.02;margin:17px 0 20px;max-width:620px}
-.hero-copy>p{font-size:17px;color:var(--muted);max-width:540px;line-height:1.75}
+h1,h2,h3,p{margin-top:0}h1,h2{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em}.serif{font-family:Georgia,serif}
+h1{font-size:clamp(34px,3.8vw,46px);line-height:1.08;margin:17px 0 16px;max-width:620px}
+.hero-copy>p{font-size:16px;color:var(--muted);max-width:540px;line-height:1.7}
 .hero-proof{display:flex;gap:17px;flex-wrap:wrap;margin:23px 0;color:#536459;font-size:12px}.hero-proof span:before{content:"✓";color:var(--green2);font-weight:900;margin-right:7px}
 .price-line{display:flex;align-items:baseline;gap:12px;margin:22px 0 5px}.price{font-size:38px;font-weight:800;letter-spacing:-1.5px;color:var(--green)}.old{color:#899188;text-decoration:line-through;font-size:17px}
 .saving{font-size:12px;color:var(--green2);font-weight:800}.hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:20px}.hero-actions .btn{min-height:52px}.micro{font-size:11px;color:#78847b;margin-top:13px}.pay-marks{font-size:11px;color:#78847b;margin-top:6px}
 .book-stage{min-height:470px;position:relative;display:flex;align-items:center;justify-content:center}
-.stage-blob{position:absolute;width:410px;height:410px;border-radius:50%;background:#e8e9dc;right:6%;top:8%}
+.stage-blob{position:absolute;width:410px;height:410px;border-radius:50%;background:#eff3e6;right:6%;top:8%}
 .stage-book{position:relative;width:210px;height:auto;border-radius:12px;box-shadow:14px 20px 32px #26382d30}
 .stage-book.b2{transform:rotate(-12deg) translate(30px,16px);z-index:1}
 .stage-book.b1{transform:translateY(-14px);z-index:3;width:245px;box-shadow:18px 28px 44px #26382d45}
 .stage-book.b3{transform:rotate(12deg) translate(-30px,20px);z-index:2}
-.stage-note{position:absolute;bottom:20px;right:0;background:#fffdf8;border:1px solid var(--line);padding:13px 17px;border-radius:15px;box-shadow:var(--shadow);font-size:12px;color:var(--muted)}
-.stats{background:#fffdf8;border-block:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}.stat{text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-family:Georgia,serif;font-size:29px;font-weight:500}.stat span{font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.stage-note{position:absolute;bottom:8px;right:0;z-index:3;background:#ffffff;border:1px solid var(--line);padding:13px 17px;border-radius:15px;box-shadow:var(--shadow);font-size:12px;color:var(--muted)}
+.stats{background:#ffffff;border-block:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}.stat{text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:29px;font-weight:700}.stat span{font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
 section{padding:88px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 42px}.section-head h2{font-size:clamp(34px,4vw,49px);line-height:1.08;margin:12px 0 14px}.section-head p{color:var(--muted);font-size:15px}
-.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.benefit{background:#fffdf8;border:1px solid var(--line);padding:27px;border-radius:20px}.benefit-icon{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sage);font-size:20px;margin-bottom:17px}.benefit h3{font-family:Georgia,serif;font-size:23px;font-weight:500;margin-bottom:8px}.benefit p{color:var(--muted);font-size:13px;margin:0}
-.books{background:#f2f0e8}.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#fffdf8;border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column}.cover{height:300px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;overflow:hidden;position:relative;background:#efe2d5}.cover img{width:100%;height:100%;object-fit:contain;display:block}.cover.c2{background:#e1e8dc}.cover.c3{background:#f1e5d7}
-.product h3{font-family:Georgia,serif;font-size:25px;line-height:1.08;font-weight:500;margin:0 0 8px}.meta{font-size:11px;color:var(--green2);font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}.product p{color:var(--muted);font-size:13px;min-height:60px}.product ul{padding-left:18px;color:#56645a;font-size:12px;line-height:1.9;margin:0 0 18px}.product-bottom{margin-top:auto;border-top:1px solid var(--line);padding-top:15px}.product-bottom .price-row{display:flex;align-items:baseline;gap:9px}.product-bottom strong{font-size:22px}.product-bottom del{color:#899188;font-size:14px}
+.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.benefit{background:#ffffff;border:1px solid var(--line);padding:27px;border-radius:20px}.benefit-icon{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--sage);font-size:20px;margin-bottom:17px}.benefit h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:23px;font-weight:700;margin-bottom:8px}.benefit p{color:var(--muted);font-size:13px;margin:0}
+.books{background:#f5f7f0}.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#ffffff;border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column}.cover{height:300px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;overflow:hidden;position:relative;background:#efe2d5}.cover img{width:100%;height:100%;object-fit:contain;display:block}.cover.c2{background:#e1e8dc}.cover.c3{background:#f1e5d7}
+.product h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:25px;line-height:1.08;font-weight:700;margin:0 0 8px}.meta{font-size:11px;color:var(--green2);font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}.product p{color:var(--muted);font-size:13px;min-height:60px}.product ul{padding-left:18px;color:#56645a;font-size:12px;line-height:1.9;margin:0 0 18px}.product-bottom{margin-top:auto;border-top:1px solid var(--line);padding-top:15px}.product-bottom .price-row{display:flex;align-items:baseline;gap:9px}.product-bottom strong{font-size:22px}.product-bottom del{color:#899188;font-size:14px}
 .included-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.included-art{min-height:0;aspect-ratio:2/3;max-width:400px;width:100%;margin-inline:auto;border-radius:28px;overflow:hidden;position:relative}.included-art img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
 .included-copy h2{font-size:43px;line-height:1.05;margin:12px 0 17px}.included-copy>p{color:var(--muted);font-size:14px}.checklist{list-style:none;padding:0;margin:22px 0}.checklist li{padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;color:#4e5f53}.checklist li:before{content:"✓";color:var(--green2);font-weight:900;margin-right:11px}
-.preview{background:#fffdf8}.preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.preview-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--cream)}.preview-img{height:360px;overflow:hidden}.preview-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.preview-card h3{font-family:Georgia,serif;font-size:20px;font-weight:500;margin:14px 16px 3px}.preview-card p{font-size:11px;color:var(--muted);margin:0 16px 16px}
-.gallery-sec{background:#f6f1e6}
+.preview{background:#ffffff}.preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.preview-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--cream)}.preview-img{height:360px;overflow:hidden}.preview-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.preview-card h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:20px;font-weight:700;margin:14px 16px 3px}.preview-card p{font-size:11px;color:var(--muted);margin:0 16px 16px}
+.gallery-sec{background:#f5f7f0}
 .gallery-img{height:280px}
 .gallery-img img{object-position:center}
 .preview-card .macro{font-size:12px;font-weight:700;color:var(--green);margin:0 16px 2px}
 .per-recipe{font-size:13px;font-weight:700;color:var(--green);margin:10px 0 0}
 .per-recipe.small{font-size:12px;margin:6px 0 0}
 .compare-wrap{margin-top:20px}
-.compare-wrap h3{font-family:Georgia,serif;font-size:24px;font-weight:500;margin:0 0 6px}
+.compare-wrap h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:24px;font-weight:700;margin:0 0 6px}
 .compare-wrap p{font-size:13px;color:var(--muted);margin:10px 0 0}
 .compare{width:100%;border-collapse:collapse;font-size:13px}
 .compare th,.compare td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
@@ -82,21 +86,21 @@ section{padding:88px 0}.section-head{text-align:center;max-width:690px;margin:0 
 .compare .yes{color:var(--green);font-weight:700}
 .persona-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .persona{border:1px solid var(--line);border-radius:18px;background:var(--paper);padding:18px}
-.persona h3{font-family:Georgia,serif;font-size:19px;font-weight:500;margin:0 0 4px}
+.persona h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:19px;font-weight:700;margin:0 0 4px}
 .persona p{font-size:13px;color:var(--muted);margin:0}
 .persona a{color:var(--green);font-weight:700}
 
-.how{background:var(--sage)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{text-align:center;padding:12px}.step-num{width:48px;height:48px;margin:0 auto 17px;border-radius:50%;background:var(--green);color:white;display:grid;place-items:center;font-family:Georgia,serif;font-size:22px}.step h3{font-family:Georgia,serif;font-weight:500;font-size:23px}.step p{font-size:13px;color:var(--muted);max-width:260px;margin:auto}
-.bundle{background:#f2f0e8}.bundle-card{max-width:850px;margin:auto;background:#fffdf8;border:1px solid #d9e0d5;border-radius:28px;box-shadow:var(--shadow);padding:38px;display:grid;grid-template-columns:1fr .9fr;gap:35px;align-items:center}.bundle-visual{background:#f0e8dc;border-radius:20px;min-height:310px;display:flex;align-items:center;justify-content:center;overflow:hidden}.bundle-visual img{width:160px;height:auto;border-radius:10px;box-shadow:10px 14px 24px #26382d30;margin:0 -8px}.pill{display:inline-block;background:#e6eee4;color:var(--green);font-size:10px;font-weight:900;letter-spacing:.12em;padding:8px 12px;border-radius:99px}.bundle-copy h2{font-size:37px;line-height:1.04;margin:15px 0}.bundle-copy p{font-size:13px;color:var(--muted)}.bundle-list{padding:0;list-style:none;font-size:12px;color:#4e5f53;line-height:2}.bundle-list li:before{content:"✓";color:var(--green2);font-weight:900;margin-right:9px}.bundle-price{display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);padding-top:17px;margin-top:16px}.bundle-price strong{font-size:39px;color:var(--green)}.bundle-price del{color:#899188}.bundle-copy .btn{width:100%;margin-top:12px}
-.guarantee{display:flex;gap:22px;align-items:center;max-width:760px;margin:auto;padding:30px;border:1px solid var(--line);background:#fffdf8;border-radius:22px}.seal{width:76px;height:76px;flex:0 0 76px;border:2px solid #8ca48c;border-radius:50%;display:grid;place-items:center;color:var(--green);font-family:Georgia,serif;text-align:center;font-size:13px;line-height:1.1}.guarantee h3{font-family:Georgia,serif;font-size:25px;font-weight:500;margin:0 0 5px}.guarantee p{font-size:13px;color:var(--muted);margin:0}
-.faq{background:#fffdf8}.faq-list{max-width:790px;margin:auto}.faq-item{border-bottom:1px solid var(--line)}.faq-q{width:100%;display:flex;justify-content:space-between;gap:20px;text-align:left;background:none;border:0;padding:20px 0;color:var(--ink);font-weight:700;cursor:pointer}.faq-q span:last-child{font-size:20px;color:var(--green)}.faq-a{display:none;color:var(--muted);font-size:13px;padding:0 30px 18px 0}.faq-item.open .faq-a{display:block}
+.how{background:var(--sage)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{text-align:center;padding:12px}.step-num{width:48px;height:48px;margin:0 auto 17px;border-radius:50%;background:var(--green);color:white;display:grid;place-items:center;font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:22px}.step h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:23px}.step p{font-size:13px;color:var(--muted);max-width:260px;margin:auto}
+.bundle{background:var(--sage2)}.bundle-card{max-width:850px;margin:auto;background:#ffffff;border:1px solid #d9e0d5;border-radius:28px;box-shadow:var(--shadow);padding:38px;display:grid;grid-template-columns:1fr .9fr;gap:35px;align-items:center}.bundle-visual{background:#f0e8dc;border-radius:20px;min-height:310px;display:flex;align-items:center;justify-content:center;overflow:hidden}.bundle-visual img{width:160px;height:auto;border-radius:10px;box-shadow:10px 14px 24px #26382d30;margin:0 -8px}.pill{display:inline-block;background:#e7f4ec;color:var(--green);font-size:10px;font-weight:900;letter-spacing:.12em;padding:8px 12px;border-radius:99px}.bundle-copy h2{font-size:37px;line-height:1.04;margin:15px 0}.bundle-copy p{font-size:13px;color:var(--muted)}.bundle-list{padding:0;list-style:none;font-size:12px;color:#4e5f53;line-height:2}.bundle-list li:before{content:"✓";color:var(--green2);font-weight:900;margin-right:9px}.bundle-price{display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);padding-top:17px;margin-top:16px}.bundle-price strong{font-size:39px;color:var(--green)}.bundle-price del{color:#899188}.bundle-copy .btn{width:100%;margin-top:12px}
+.guarantee{display:flex;gap:22px;align-items:center;max-width:760px;margin:auto;padding:30px;border:1px solid var(--line);background:#ffffff;border-radius:22px}.seal{width:76px;height:76px;flex:0 0 76px;border:2px solid #1e7a46;border-radius:50%;display:grid;place-items:center;color:var(--green);font-family:Inter,ui-sans-serif,system-ui,sans-serif;text-align:center;font-size:13px;line-height:1.1}.guarantee h3{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:25px;font-weight:700;margin:0 0 5px}.guarantee p{font-size:13px;color:var(--muted);margin:0}
+.faq{background:#ffffff}.faq-list{max-width:790px;margin:auto}.faq-item{border-bottom:1px solid var(--line)}.faq-q{width:100%;display:flex;justify-content:space-between;gap:20px;text-align:left;background:none;border:0;padding:20px 0;color:var(--ink);font-weight:700;cursor:pointer}.faq-q span:last-child{font-size:20px;color:var(--green)}.faq-a{display:none;color:var(--muted);font-size:13px;padding:0 30px 18px 0}.faq-item.open .faq-a{display:block}
 .final-cta{background:var(--green);color:white;text-align:center;padding:75px 0}.final-cta .eyebrow{color:#d4e1d2}.final-cta h2{font-size:clamp(36px,4.6vw,54px);max-width:730px;margin:12px auto 15px}.final-cta p{color:#e0e9df;font-size:14px}.final-cta .btn{background:#fff;color:var(--green);margin-top:10px}
-footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-row p{font-size:11px;color:#b9c8ba;margin:8px 0 0}.footer-links{display:flex;gap:18px;font-size:11px;color:#d2ddd2}
+footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-row p{font-size:11px;color:#b9c8ba;margin:8px 0 0}.footer-links{display:flex;gap:18px;font-size:11px;color:#d2ddd2}
 .mobile-buy{display:none}
 @media(max-width:850px){.hero-grid{gap:20px}.book-stage{min-height:390px}.stage-book{width:170px}.stage-book.b1{width:200px}.book-stage .stage-blob{width:330px;height:330px}.bundle-card{gap:22px;padding:26px}.navlinks{gap:15px}}
 @media(max-width:680px){
  .wrap{width:min(100% - 32px,var(--max))}.announcement{font-size:10px}.nav{height:64px}.navlinks{display:none}.navcta{padding:11px 15px;font-size:11px}
- .hero{padding:48px 0 38px}.hero-grid{grid-template-columns:1fr;gap:6px}.hero-copy{text-align:center}.hero-copy>p{font-size:15px;margin-inline:auto}.hero h1{font-size:46px}.hero-proof{justify-content:center;gap:10px}.hero-actions{justify-content:center}.hero-actions .btn{width:100%}.price-line{justify-content:center}.book-stage{min-height:315px;margin-top:0}.stage-blob{width:280px!important;height:280px!important;right:auto!important;top:0!important}.stage-book{width:150px;margin:0 -12px}.stage-book.b1{width:165px}.stage-book.b2{transform:rotate(-12deg) translate(18px,16px)}.stage-book.b3{transform:rotate(12deg) translate(-18px,20px)}.book-stage .stage-note{bottom:0;right:2px;font-size:10px}
+ .hero{padding:48px 0 38px}.hero-grid{grid-template-columns:1fr;gap:6px}.hero-copy{text-align:center}.hero-copy>p{font-size:15px;margin-inline:auto}.hero h1{font-size:34px}.hero-proof{justify-content:center;gap:10px}.hero-actions{justify-content:center}.hero-actions .btn{width:100%}.price-line{justify-content:center}.book-stage{min-height:315px;margin-top:0}.stage-blob{width:280px!important;height:280px!important;right:auto!important;top:0!important}.stage-book{width:150px;margin:0 -12px}.stage-book.b1{width:165px}.stage-book.b2{transform:rotate(-12deg) translate(18px,16px)}.stage-book.b3{transform:rotate(12deg) translate(-18px,20px)}.book-stage .stage-note{bottom:0;right:2px;font-size:10px;z-index:3}
  .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:17px;padding:22px 0}.stat:nth-child(2){border:0}.stat strong{font-size:25px}
  section{padding:62px 0}.section-head{margin-bottom:28px}.section-head h2{font-size:36px}.benefit-grid,.book-grid,.preview-grid,.steps{grid-template-columns:1fr}.benefit{padding:22px}.product{padding:17px}.cover{height:260px}.product p{min-height:0}
  .included-grid{grid-template-columns:1fr;gap:28px}.included-art{min-height:0;max-width:340px}.included-copy h2{font-size:36px}
@@ -104,43 +108,43 @@ footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:
  .bundle-card{grid-template-columns:1fr;padding:17px;gap:20px}.bundle-visual{min-height:260px}.bundle-visual img{width:130px}.bundle-copy{padding:0 5px 8px}.bundle-copy h2{font-size:32px}
  .guarantee{padding:20px;align-items:flex-start}.seal{width:62px;height:62px;flex-basis:62px;font-size:11px}.guarantee h3{font-size:21px}
  .final-cta{padding:60px 0}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}
- .mobile-buy{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s}.mobile-buy.visible{transform:translateY(0)}.mobile-buy .mini-price{font-weight:800;color:var(--green);font-size:19px}.mobile-buy small{display:block;color:var(--muted);font-size:9px}.mobile-buy .btn{padding:12px 17px;font-size:11px;white-space:nowrap}
+ .mobile-buy{display:flex;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s}.mobile-buy.visible{transform:translateY(0)}.mobile-buy .mini-price{font-weight:800;color:var(--green);font-size:19px}.mobile-buy small{display:block;color:var(--muted);font-size:9px}.mobile-buy .btn{padding:12px 17px;font-size:11px;white-space:nowrap}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 .hero-rating{display:flex;align-items:center;gap:11px;margin-top:18px;text-decoration:none;color:var(--ink)}
 .hero-avatars{display:flex}
-.hero-avatars img{width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #fbf8f1;margin-left:-9px}
+.hero-avatars img{width:32px;height:32px;border-radius:50%;object-fit:cover;border:2px solid #ffffff;margin-left:-9px}
 .hero-avatars img:first-child{margin-left:0}
-.hero-rating .stars{color:#e9a319;font-size:14px;letter-spacing:2px}
+.hero-rating .stars{color:#0e8a5f;font-size:14px;letter-spacing:2px}
 .hero-rating span:last-child{font-size:13px;color:var(--muted)}
 .hero-rating strong{color:var(--ink)}
 .review-summary{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:14px;font-size:14px}
-.review-summary .stars{color:#e9a319;font-size:16px;letter-spacing:2px}
+.review-summary .stars{color:#0e8a5f;font-size:16px;letter-spacing:2px}
 .carousel{max-width:780px;margin:auto}
 .review-viewport{position:relative}
-.review-slide{display:none;background:#fffdf8;border:1px solid var(--line);border-radius:24px;padding:38px 42px;box-shadow:var(--shadow)}
+.review-slide{display:none;background:#ffffff;border:1px solid var(--line);border-radius:24px;padding:38px 42px;box-shadow:var(--shadow)}
 .review-slide.active{display:block}
 .review-top{display:flex;align-items:center;gap:16px;margin-bottom:20px}
 .review-avatar{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:0 0 72px;border:3px solid var(--sage)}
-.review-slide .stars{color:#e9a319;font-size:17px;letter-spacing:3px}
-.review-quote{font-family:Georgia,serif;font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.02em;font-weight:500;margin:0 0 14px}
+.review-slide .stars{color:#0e8a5f;font-size:17px;letter-spacing:3px}
+.review-quote{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.02em;font-weight:700;margin:0 0 14px}
 .review-slide p{color:var(--muted);font-size:15px;line-height:1.7;margin:0}
 .review-who{margin-top:16px;font-size:13px;color:var(--muted)}
 .review-who strong{color:var(--ink)}
 .carousel-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:26px}
-.carousel-arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fffdf8;color:var(--green);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;flex:0 0 48px}
+.carousel-arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#ffffff;color:var(--green);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;flex:0 0 48px}
 .carousel-arrow:hover{background:var(--sage)}
 .carousel-dots{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;max-width:320px}
 .carousel-dots button{width:9px;height:9px;border-radius:99px;border:0;background:#cfd6c9;cursor:pointer;padding:0}
 .carousel-dots button.active{width:26px;background:var(--green)}
-.mini-reviews{padding:46px 0;background:#fffdf8;border-block:1px solid var(--line)}
+.mini-reviews{padding:46px 0;background:#ffffff;border-block:1px solid var(--line)}
 .mini-carousel{max-width:660px;margin:auto}
 .mini-slide{display:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 26px;align-items:center;gap:18px;box-shadow:var(--shadow)}
 .mini-slide.active{display:flex}
 .mini-avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 52px;border:2px solid var(--sage)}
-.mini-slide .stars{color:#e9a319;font-size:13px;letter-spacing:2px}
-.mini-quote{font-family:Georgia,serif;font-size:19px;line-height:1.3;margin:4px 0 6px}
+.mini-slide .stars{color:#0e8a5f;font-size:13px;letter-spacing:2px}
+.mini-quote{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:19px;line-height:1.3;margin:4px 0 6px}
 .mini-who{font-size:12px;color:var(--muted)}
 .mini-who strong{color:var(--ink)}
 .mini-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:18px}
@@ -151,6 +155,89 @@ footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:
 .mini-dots button.active{width:22px;background:var(--green)}
 @media(max-width:680px){.hero-rating{justify-content:center}.mini-slide{padding:18px}.mini-quote{font-size:17px}.review-slide{padding:26px 22px}.review-avatar{width:56px;height:56px;flex-basis:56px}.carousel-arrow{width:42px;height:42px;flex-basis:42px}}
 @media(max-width:680px){.book-stage{order:-1}}
+
+/* --- Resilia-style additions --- */
+.ticker{overflow:hidden;background:#fff;border-bottom:1px solid var(--line);padding:11px 0}
+.ticker-track{display:flex;gap:26px;white-space:nowrap;width:max-content;animation:tick 30s linear infinite}
+.ticker-track span{font-size:13px;font-weight:600;color:var(--ink)}
+.ticker-track i{color:var(--emerald);font-style:normal}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero-rating{display:inline-flex;align-items:center;gap:11px;background:#f5f7f0;border:1px solid var(--line);border-radius:99px;padding:7px 14px 7px 9px;margin-top:0}
+.chip-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px 14px;margin:20px 0 6px}
+.chip-grid span{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:600;color:#3d4a41}
+.chip-grid i{color:var(--emerald);font-style:normal;font-weight:800}
+.bundle-select{margin-top:18px}
+.bundle-opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;position:relative;margin-bottom:10px;font-family:inherit;color:var(--ink)}
+.bundle-opt img{width:44px;height:56px;object-fit:cover;border-radius:4px;flex:0 0 44px}
+.opt-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.opt-name{font-weight:700;font-size:15px}
+.opt-meta{font-size:12px;color:var(--muted)}
+.opt-price{margin-left:auto;font-weight:800;font-size:16px;color:var(--emerald);white-space:nowrap}
+.opt-price del{color:#899188;font-weight:400;font-size:13px}
+.bundle-opt.selected{background:var(--mint);border-color:#2e9e6b;box-shadow:0 0 0 1px #2e9e6b}
+.opt-badge{position:absolute;top:-10px;right:12px;background:var(--green);color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;padding:4px 10px;border-radius:99px}
+.delivery{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:var(--muted);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:11px 0;margin-top:16px}
+.delivery .dot{width:8px;height:8px;border-radius:50%;background:var(--emerald);flex:0 0 8px}
+.btn-hero{width:100%;min-height:56px;font-size:15px;margin-top:16px}
+.btn-price{border:1px solid rgba(255,255,255,.65);border-radius:99px;padding:3px 11px;margin-left:8px;font-size:14px}
+.btn-pill{border-radius:999px!important;background:#f5f3e8!important;color:var(--green)!important;white-space:nowrap}
+.hero-acc{margin-top:18px;border-top:1px solid var(--line)}
+.hero-acc details{border-bottom:1px solid var(--line)}
+.hero-acc summary{display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;cursor:pointer;font-weight:600;font-size:15px;padding:14px 0}
+.hero-acc summary::-webkit-details-marker{display:none}
+.hero-acc summary span{font-size:20px;color:var(--green);font-weight:400}
+.hero-acc p{color:var(--muted);font-size:13px;margin:0;padding:0 24px 16px 0}
+.stage-badge{position:absolute;top:4px;right:2%;width:84px;height:84px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:15px;line-height:1.15;z-index:4;box-shadow:var(--shadow);transform:rotate(8deg)}
+.banner{background:var(--green);color:#fff;padding:56px 0}
+.banner-in{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.banner-num{font-size:clamp(48px,6vw,72px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.banner p{color:#d4e1d2;font-size:15px;max-width:520px;margin:10px 0 0}
+.inside-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.inside-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(29,74,46,.06)}
+.inside-img{height:200px;overflow:hidden}
+.inside-img img{width:100%;height:100%;object-fit:cover;display:block}
+.inside-card h3{font-size:18px;margin:16px 18px 6px}
+.inside-card p{font-size:13px;color:var(--muted);margin:0 18px 18px}
+.compare-sec{background:var(--olive);color:#fff;padding:88px 0}
+.compare-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.compare-table{display:grid;grid-template-columns:1fr 1fr;border-radius:16px;overflow:hidden}
+.ct-col{padding:24px}
+.ct-col img{width:90px;border-radius:6px;margin-bottom:14px;box-shadow:0 8px 20px rgba(0,0,0,.25);display:block}
+.ct-spacer{height:104px}
+.ct-us{background:var(--olive2);color:#fff}
+.ct-them{background:#fff;color:#5a5a5a}
+.ct-col h3{font-size:19px;margin:0 0 12px}
+.ct-col ul{list-style:none;padding:0;margin:0;font-size:13px;line-height:2.1}
+.compare-copy h2{color:#fff;font-size:clamp(30px,3.6vw,44px);line-height:1.1;margin:12px 0 18px}
+.compare-line{color:#e6ede4;font-size:14px;margin:0 0 10px}
+.compare-copy .btn{margin-top:14px}
+.guarantee-sec{background:var(--sage);padding:88px 0}
+.guarantee-sec h2{font-size:clamp(30px,3.6vw,44px);margin:12px 0 14px}
+.guarantee-sub{color:var(--muted);font-size:15px;margin:0}
+.guarantee-sec .guarantee{margin-top:28px;text-align:left}
+.mini-reviews{background:#f5f7f0}
+.product-bottom strong{color:var(--emerald)}
+.bundle-price strong{color:var(--emerald)}
+.per-recipe{color:var(--emerald)}
+@media(max-width:900px){.navlinks{display:none}}
+@media(max-width:850px){.inside-grid{grid-template-columns:1fr 1fr}.compare-grid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:680px){
+ .hero h1{font-size:34px}
+ .banner-in{flex-direction:column;text-align:center;gap:20px}
+ .banner p{margin-inline:auto}
+ .inside-grid{grid-template-columns:1fr}
+ .stage-badge{width:64px;height:64px;font-size:12px}
+ .ticker-track span{font-size:12px}
+ .opt-name{font-size:14px}
+ .bundle-opt{padding:10px 12px}
+ .hero-copy,.book-stage{min-width:0}
+ .logo{font-size:15px;letter-spacing:.1em}
+ .nav{grid-template-columns:auto 1fr;gap:12px}
+ .nav .logo{grid-column:1;justify-self:start}
+ .navcta{grid-column:2}
+ .hero-rating span:last-child{white-space:nowrap;font-size:12px}
+ .hero-avatars img:nth-child(4){display:none}
+}
 </style>
 </head>
 <body>
@@ -158,43 +245,58 @@ footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:
 <header>
  <div class="wrap nav">
   <a class="logo" href="#">naturally <span>craveable.</span></a>
-  <nav class="navlinks"><a href="#cookbooks">The cookbooks</a><a href="#inside">What's inside</a><a href="#previews">Look inside</a><a href="#faq">FAQ</a><a href="mailto:wellnessherbsmoothies@gmail.com">Contact</a></nav>
+  <nav class="navlinks"><a href="#cookbooks">The cookbooks</a><a href="#inside">What's inside</a><a href="#faq">FAQ</a><a href="mailto:wellnessherbsmoothies@gmail.com">Contact</a></nav>
   <a class="navcta" href="#bundle">GET THE COLLECTION</a>
  </div>
 </header>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>240 Recipes</span><i>•</i><span>Instant PDF Download</span><i>•</i><span>30-Day Money-Back Guarantee</span><i>•</i><span>5.0 ★ from 45 Reader Reviews</span><i>•</i><span>A Photo With Every Recipe</span><i>•</i><span>Meal Plans Included</span><i>•</i><span>240 Recipes</span><i>•</i><span>Instant PDF Download</span><i>•</i><span>30-Day Money-Back Guarantee</span><i>•</i><span>5.0 ★ from 45 Reader Reviews</span><i>•</i><span>A Photo With Every Recipe</span><i>•</i><span>Meal Plans Included</span><i>•</i></div></div>
 <main>
 <section class="hero">
  <div class="wrap hero-grid">
-  <div class="hero-copy">
-   <div class="eyebrow">A more delicious everyday</div>
-   <h1>Eat what you love. Make every meal feel good.</h1>
-  <a class="hero-rating" href="#reviews"><span class="hero-avatars"><img src="assets/reviews/avatar-22.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-23.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-24.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-26.jpg" alt="" loading="lazy"></span><span class="stars">★★★★★</span><span><strong>5.0</strong> · 45 reader reviews</span></a>
-   <p>Enjoy naturally sweet treats, satisfying everyday meals and gut-friendly recipes with three digital cookbooks designed to make home cooking easier and more enjoyable.</p>
-   <div class="hero-proof"><span>240 recipes</span><span>3 complete cookbooks</span><span>Instant PDF access</span></div>
-      <style>
-   .bf-countdown{margin:8px 0 0;background:linear-gradient(180deg,#eecf85,#d9ad55);border:1px solid #c69a45;border-radius:8px;padding:5px 10px;text-align:center;box-shadow:0 2px 6px rgba(160,120,40,.22)}
-   .bf-countdown span{font-size:12px;font-weight:800;letter-spacing:.04em;color:#1e3a2d}
-   @media(max-width:680px){.bf-countdown{padding:5px 8px}.bf-countdown span{font-size:12px;letter-spacing:.03em}}
-   </style>
-   <div class="bf-countdown"><span>🔥 LIMITED-TIME OFFER - <span class="cd-t">12:00:00</span></span></div>
-   <div class="price-line"><span class="price">$39.99</span><span class="old">$84.97</span></div>
-   <div class="saving">GET ALL THREE · SAVE $44.98 (53%)</div>
-   <div class="hero-actions"><a class="btn" href="#bundle">GET ALL 3 COOKBOOKS</a><a class="btn secondary" href="#cookbooks">EXPLORE THE BOOKS</a></div>
-   <div class="micro">Digital PDF collection · Secure checkout · 30-day money-back guarantee</div>
-   <div class="pay-marks">Visa · Mastercard · American Express · PayPal — all accepted</div>
-  </div>
   <div class="book-stage" aria-label="The three Naturally Craveable cookbooks">
    <div class="stage-blob"></div>
    <img class="stage-book b2" src="assets/cover-b2-300.jpg" alt="Eat More, Weigh Less cover" width="300" height="320">
    <img class="stage-book b1" src="assets/cover-b1-300.jpg" alt="Guilt-Free Cravings cover" width="300" height="320" fetchpriority="high">
    <img class="stage-book b3" src="assets/cover-b3-300.jpg" alt="Beat the Bloat cover" width="300" height="320">
+   <div class="stage-badge">53%<br>OFF</div>
    <div class="stage-note">Your complete digital cookbook collection</div>
+  </div>
+  <div class="hero-copy">
+   <a class="hero-rating" href="#reviews"><span class="hero-avatars"><img src="assets/reviews/avatar-22.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-23.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-24.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-26.jpg" alt="" loading="lazy"></span><span class="stars">★★★★★</span><span><strong>5.0</strong> · 45 reader reviews</span></a>
+   <div class="eyebrow">A more delicious everyday</div>
+   <h1>Eat what you love. Make every meal feel good.</h1>
+   <p>Enjoy naturally sweet treats, satisfying everyday meals and gut-friendly recipes with three digital cookbooks designed to make home cooking easier and more enjoyable.</p>
+   <div class="chip-grid">
+    <span><i>✓</i>240 recipes</span>
+    <span><i>✓</i>Instant PDF access</span>
+    <span><i>✓</i>30-day guarantee</span>
+    <span><i>✓</i>A photo with every recipe</span>
+   </div>
+   <div class="bundle-select" id="bundleSelect">
+    <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/Q8X7HRHX2LJ66"><img src="assets/cover-b1-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Guilt-Free Cravings</span><span class="opt-meta">120 recipes · 328 pages</span></span><span class="opt-price">$19.99 <del>$39.99</del></span></button>
+    <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/PRGD3P6BX3P6C"><img src="assets/cover-b2-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Eat More, Weigh Less</span><span class="opt-meta">60 recipes · 221 pages</span></span><span class="opt-price">$19.99 <del>$24.99</del></span></button>
+    <button type="button" class="bundle-opt" data-price="$24.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/SFBT26YZYEHNY"><img src="assets/cover-b3-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Beat the Bloat</span><span class="opt-meta">60 recipes · 144 pages</span></span><span class="opt-price">$24.99 <del>$29.99</del></span></button>
+    <button type="button" class="bundle-opt selected" data-price="$39.99" data-label="GET ALL 3 COOKBOOKS" data-href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ"><span class="opt-badge">MOST POPULAR</span><img src="assets/cover-bundle.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Complete Kitchen — All 3 Books</span><span class="opt-meta">240 recipes · 693 pages · Save $44.98</span></span><span class="opt-price">$39.99 <del>$84.97</del></span></button>
+   </div>
+   <div class="delivery"><span class="dot"></span>Instant download — your PDFs are ready seconds after payment</div>
+   <a class="btn btn-hero" id="heroCta" href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ">GET ALL 3 COOKBOOKS <span class="btn-price">$39.99</span> →</a>
+   <div class="micro">One-time purchase · No subscription · Secure PayPal checkout</div>
+   <div class="pay-marks">Visa · Mastercard · American Express · PayPal — all accepted</div>
+   <div class="hero-acc">
+    <details><summary>What's inside the collection?<span>+</span></summary><p>All three cookbooks — Guilt-Free Cravings (120 recipes), Eat More, Weigh Less (60 recipes) and Beat the Bloat (60 recipes). 240 recipes across 693 pages, with meal plans, shopping lists and a photo for every recipe.</p></details>
+    <details><summary>How do I get my cookbooks?<span>+</span></summary><p>Right after payment you land on your private download page and your PDFs unlock automatically. They open on any phone, tablet or computer — and you can print any recipe.</p></details>
+    <details><summary>What if it's not for me?<span>+</span></summary><p>Every purchase is covered by a 30-day money-back guarantee. Email us within 30 days and we'll refund you — no questions asked.</p></details>
+   </div>
   </div>
  </div>
 </section>
 <div class="stats"><div class="wrap stats-grid">
  <div class="stat"><strong>240</strong><span>Recipes</span></div><div class="stat"><strong>693</strong><span>Total pages</span></div><div class="stat"><strong>3</strong><span>Digital cookbooks</span></div><div class="stat"><strong>30 days</strong><span>Money-back guarantee</span></div>
 </div></div>
+<section class="banner"><div class="wrap banner-in">
+ <div><div class="banner-num">240+</div><p>recipes across 3 complete cookbooks — desserts, everyday meals and gut-friendly cooking, with a photo for every recipe.</p></div>
+ <a class="btn btn-pill" href="#bundle">Try Risk-Free Today</a>
+</div></section>
 <section class="mini-reviews"><div class="wrap">
   <div class="mini-carousel" id="miniCarousel">
    <div class="mini-viewport">
@@ -210,13 +312,14 @@ footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:
    <div class="mini-nav"><button class="mini-arrow" id="miniPrev" aria-label="Previous review">&lsaquo;</button><div class="mini-dots" id="miniDots"></div><button class="mini-arrow" id="miniNext" aria-label="Next review">&rsaquo;</button></div>
   </div>
  </div></section>
-<section>
+<section id="inside">
  <div class="wrap">
-  <div class="section-head"><div class="eyebrow">Food that fits real life</div><h2>More variety. Less guesswork.</h2><p>A thoughtful collection for the different ways you want to eat throughout the week.</p></div>
-  <div class="benefit-grid">
-   <article class="benefit"><div class="benefit-icon">♡</div><h3>Make room for cravings</h3><p>Explore dessert and everyday favorites made with thoughtfully chosen ingredients, including recipes without refined sugar.</p></article>
-   <article class="benefit"><div class="benefit-icon">✳</div><h3>Keep meals satisfying</h3><p>Find practical breakfasts, lunches, dinners and snacks, with recipe information to help you make informed choices.</p></article>
-   <article class="benefit"><div class="benefit-icon">⌁</div><h3>Bring a little structure</h3><p>Use the included planning resources and shopping lists to make your next week in the kitchen feel more organized.</p></article>
+  <div class="section-head"><div class="eyebrow">What's inside</div><h2>Three books. Everything you need to cook well.</h2><p>Real recipe pages, real photos, real plans — here's what's inside each book.</p></div>
+  <div class="inside-grid">
+   <article class="inside-card"><div class="inside-img"><img src="assets/gallery-b1-brownies.webp" alt="Midnight Fudge Brownies from Guilt-Free Cravings" loading="lazy"></div><h3>Guilt-Free Cravings</h3><p>120 desserts, breakfasts, mains and drinks with zero refined sugar — and a photo with every recipe.</p></article>
+   <article class="inside-card"><div class="inside-img"><img src="assets/gallery-b2-salmon-skillet.webp" alt="Creamy Tuscan Garlic Salmon Skillet from Eat More, Weigh Less" loading="lazy"></div><h3>Eat More, Weigh Less</h3><p>60 satisfying meals, every one under 500 calories with 25 g of protein or more.</p></article>
+   <article class="inside-card"><div class="inside-img"><img src="assets/gallery-b3-mango-cups.webp" alt="Cardamom Mango Cups from Beat the Bloat" loading="lazy"></div><h3>Beat the Bloat</h3><p>60 gut-friendly recipes with fiber grams and a Gut Score on every page.</p></article>
+   <article class="inside-card"><div class="inside-img"><img src="assets/look-b1-pancakes.webp" alt="A recipe page with meal plan from Guilt-Free Cravings" loading="lazy"></div><h3>Plans &amp; shopping lists</h3><p>4-week and 28-day plans, shopping lists and worksheets in every book.</p></article>
   </div>
  </div>
 </section>
@@ -258,7 +361,7 @@ footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:
   </div>
  </div>
 </section>
-<section id="inside">
+<section>
  <div class="wrap included-grid">
   <div class="included-art"><img src="assets/look-b1-pancakes.webp" alt="A recipe page from Guilt-Free Cravings" loading="lazy"></div>
   <div class="included-copy"><div class="eyebrow">More than a recipe list</div><h2>Useful pages you'll come back to.</h2><p>Alongside the recipes, the collection includes planning and reference resources described in the individual books.</p>
@@ -300,22 +403,32 @@ footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:
   </div>
  </div>
 </section>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>240 Recipes</span><i>•</i><span>Instant PDF Download</span><i>•</i><span>30-Day Money-Back Guarantee</span><i>•</i><span>5.0 ★ from 45 Reader Reviews</span><i>•</i><span>A Photo With Every Recipe</span><i>•</i><span>Meal Plans Included</span><i>•</i><span>240 Recipes</span><i>•</i><span>Instant PDF Download</span><i>•</i><span>30-Day Money-Back Guarantee</span><i>•</i><span>5.0 ★ from 45 Reader Reviews</span><i>•</i><span>A Photo With Every Recipe</span><i>•</i><span>Meal Plans Included</span><i>•</i></div></div>
+<section class="compare-sec"><div class="wrap">
+ <div class="compare-grid">
+  <div class="compare-table">
+   <div class="ct-col ct-us"><img src="assets/cover-bundle.jpg" alt="Complete Kitchen — All 3 Books" loading="lazy"><h3>Naturally Craveable</h3><ul><li>✓ A photo with every recipe</li><li>✓ Instant PDF download</li><li>✓ Meal plans + shopping lists</li><li>✓ 30-day money-back guarantee</li></ul></div>
+   <div class="ct-col ct-them"><div class="ct-spacer" aria-hidden="true"></div><h3>Other cookbooks</h3><ul><li>✕ Photos on some pages only</li><li>✕ Wait days for shipping</li><li>✕ Plans sold separately</li><li>✕ No money-back promise</li></ul></div>
+  </div>
+  <div class="compare-copy"><div class="eyebrow" style="color:#b8cdb8">Naturally Craveable vs. other cookbooks</div><h2>Built for real life, not the shelf.</h2><p class="compare-line">✓ <strong>Steady everyday support</strong> — 240 recipes you'll actually cook, week after week.</p><p class="compare-line">✓ <strong>Clean &amp; complete</strong> — every recipe photographed, every plan included, nothing held back.</p><a class="btn btn-pill" href="#bundle">Try Risk-Free Today</a></div>
+ </div>
+</div></section>
 <section class="bundle" id="bundle">
  <div class="wrap">
-  <div class="section-head"><div class="eyebrow">The best value</div><h2>Bring the whole collection home.</h2><p>Three cookbooks for different moods, meals and moments in your kitchen.</p></div>
+  <div class="section-head"><div class="eyebrow">The best value</div><h2>Get all three. <span style="color:var(--emerald)">Save $44.98.</span></h2><p>Three cookbooks for different moods, meals and moments in your kitchen.</p></div>
   <div class="bundle-card">
    <div class="bundle-visual"><img src="assets/cover-b1-300.jpg" alt="Guilt-Free Cravings cover" loading="lazy"><img src="assets/cover-b2-300.jpg" alt="Eat More, Weigh Less cover" loading="lazy"><img src="assets/cover-b3-300.jpg" alt="Beat the Bloat cover" loading="lazy"></div>
    <div class="bundle-copy"><span class="pill">COMPLETE KITCHEN</span><h2>Complete Kitchen — All 3 Books</h2><p>All three digital cookbooks, together in one collection.</p>
     <ul class="bundle-list"><li>Guilt-Free Cravings — 120 recipes</li><li>Eat More, Weigh Less — 60 recipes</li><li>Beat the Bloat — 60 recipes</li><li>693 total pages of cookbook content</li><li>Meal plans and shopping resources</li><li>Instant digital PDF access</li></ul>
     <div class="bundle-price"><strong>$39.99</strong><del>$84.97</del></div><div class="saving">SAVE $44.98 · 53% OFF</div>
     <p class="per-recipe">That&rsquo;s under 17&cent; a recipe &mdash; 240 recipes for $39.99.</p>
-    <a class="btn" href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ" aria-label="Buy all 3 cookbooks for $39.99">GET ALL 3 COOKBOOKS</a>
+    <a class="btn" href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ" aria-label="Buy all 3 cookbooks for $39.99">GET ALL 3 COOKBOOKS <span class="btn-price">$39.99</span> →</a>
     <div class="micro">30-day money-back guarantee · Secure checkout</div>
    </div>
   </div>
  </div>
 </section>
-<section id="reviews" style="background:#fffdf8">
+<section id="reviews" style="background:#f5f7f0">
  <div class="wrap">
   <div class="section-head"><div class="eyebrow">Reader favorites</div><h2>Loved by home cooks.</h2><p>45 five-star reviews from readers of Naturally Craveable.</p>
    <div class="review-summary"><span class="stars">★★★★★</span><strong>5.0 out of 5</strong><span>· 45 reader reviews</span></div>
@@ -372,8 +485,13 @@ footer{padding:35px 0 95px;background:#20382a;color:#e6ede4}.footer-row{display:
   </div>
  </div>
 </section>
-<section>
- <div class="wrap"><div class="guarantee"><div class="seal">30<br>DAY<br>GUARANTEE</div><div><h3>Try it for 30 days — love it, or get your money back.</h3><p>Every purchase is backed by a 30-day money-back guarantee. If the cookbooks aren't right for you, email us at <a href="mailto:wellnessherbsmoothies@gmail.com">wellnessherbsmoothies@gmail.com</a> within 30 days for a refund.</p></div></div></div>
+<section class="guarantee-sec">
+ <div class="wrap" style="max-width:760px;text-align:center">
+  <div class="eyebrow">30-day money-back guarantee</div>
+  <h2>30-Day Risk-Free Trial</h2>
+  <p class="guarantee-sub">If you're not completely satisfied in your first 30 days, simply email us for a full refund — no questions asked.</p>
+  <div class="guarantee"><div class="seal">30<br>DAY<br>GUARANTEE</div><div style="text-align:left"><h3>Try it for 30 days — love it, or get your money back.</h3><p>Every purchase is backed by a 30-day money-back guarantee. If the cookbooks aren't right for you, email us at <a href="mailto:wellnessherbsmoothies@gmail.com">wellnessherbsmoothies@gmail.com</a> within 30 days for a refund.</p></div></div>
+ </div>
 </section>
 <section class="faq" id="faq">
  <div class="wrap">
@@ -432,5 +550,19 @@ makeCarousel('reviewCarousel','review-slide','revDots','revPrev','revNext',6000)
 makeCarousel('miniCarousel','mini-slide','miniDots','miniPrev','miniNext',5000);
 </script>
 <script>/* Offer countdown: 12h per visitor (localStorage offer_end; resets when expired) */(function(){var K="offer_end",end=0;try{end=+localStorage.getItem(K)||0;}catch(e){}if(!end||end<Date.now()){end=Date.now()+12*36e5;try{localStorage.setItem(K,String(end));}catch(e){}}function p(n){return String(n).padStart(2,"0");}function tick(){var d=end-Date.now();var h=0,m=0,s=0;if(d>0){h=Math.floor(d/36e5);m=Math.floor(d%36e5/6e4);s=Math.floor(d%6e4/1e3);}var v=p(h)+":"+p(m)+":"+p(s);document.querySelectorAll(".cd").forEach(function(e){e.textContent=v;});document.querySelectorAll(".cd-t").forEach(function(e){e.textContent=v;});}tick();setInterval(tick,1000);})();</script>
+
+<script>
+(function(){
+ var sel=document.getElementById('bundleSelect'); if(!sel) return;
+ var cta=document.getElementById('heroCta');
+ sel.addEventListener('click',function(e){
+  var b=e.target.closest('.bundle-opt'); if(!b) return;
+  sel.querySelectorAll('.bundle-opt').forEach(function(o){o.classList.remove('selected');});
+  b.classList.add('selected');
+  cta.href=b.dataset.href;
+  cta.innerHTML=b.dataset.label+' <span class="btn-price">'+b.dataset.price+'</span> \u2192';
+ });
+})();
+</script>
 </body>
 </html>
