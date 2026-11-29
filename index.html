@@ -281,11 +281,11 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
  .hero-copy>h1{order:3}
  .hero-copy>p{order:4}
  .hero-copy .chip-grid{order:5;width:100%}
- .hero-copy #heroCta{order:6}
- .hero-copy .micro{order:7}
- .hero-copy .pay-marks{order:8}
- .hero-copy .delivery{order:9;width:100%}
- .hero-copy .bundle-select{order:10;width:100%}
+ .hero-copy .bundle-select{order:6;width:100%}
+ .hero-copy .delivery{order:7;width:100%}
+ .hero-copy #heroCta{order:8}
+ .hero-copy .micro{order:9}
+ .hero-copy .pay-marks{order:10}
  .hero-copy .hero-acc{order:11;width:100%}
  footer{padding-bottom:120px}
  .fit-grid{grid-template-columns:1fr}
@@ -294,6 +294,24 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
  .sample-cols{grid-template-columns:1fr;gap:20px}
  .fit-col li,.sample-cols ul,.sample-cols ol,.sample-intro,.sample-tip{font-size:16px}
 }
+
+/* --- Resilia-style product gallery --- */
+.prod-gallery{max-width:520px;width:100%;margin-inline:auto;min-width:0}
+.single-stage.prod-gallery,.book-stage.prod-gallery{display:block;min-height:0}
+.pg-main{position:relative;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:#f5f7f0;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pg-slide{position:absolute;inset:0;opacity:0;transition:opacity .35s ease;pointer-events:none}
+.pg-slide.active{opacity:1;pointer-events:auto}
+.prod-gallery .pg-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.prod-gallery .pg-slide.fan img{width:auto;height:auto;object-fit:initial}
+.pg-slide.fan{display:flex;align-items:center;justify-content:center}
+.pg-thumbs{display:flex;align-items:center;gap:6px;margin-top:10px}
+.pg-arrow{flex:0 0 30px;width:30px;height:30px;border:0;background:transparent;color:#1d4a2e;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0}
+.pg-arrow:hover{color:#0e8a5f}
+.pg-thumb-row{display:flex;gap:6px;flex:1;min-width:0}
+.pg-thumb{flex:1;min-width:0;aspect-ratio:1/1;border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;cursor:pointer;background:#f5f7f0}
+.prod-gallery .pg-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pg-thumb.active{border-color:#1d4a2e}
+@media(max-width:680px){.prod-gallery{max-width:420px}.pg-arrow{flex-basis:26px;width:26px;height:26px;font-size:20px}}
 </style>
 </head>
 <body>
@@ -309,14 +327,29 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
 <main>
 <section class="hero">
  <div class="wrap hero-grid">
-  <div class="book-stage" aria-label="The three CravBook cookbooks">
-   <div class="stage-blob"></div>
+  <div class="book-stage prod-gallery" aria-label="The three CravBook cookbooks">
+   <div class="pg-main">
+   <div class="pg-slide fan active"><div class="stage-blob"></div>
    <img class="stage-book b2" src="assets/cover-b2-300.jpg" alt="Eat More, Weigh Less cover" width="300" height="320">
    <img class="stage-book b1" src="assets/cover-b1-300.jpg" alt="Guilt-Free Cravings cover" width="300" height="320" fetchpriority="high">
    <img class="stage-book b3" src="assets/cover-b3-300.jpg" alt="Beat the Bloat cover" width="300" height="320">
+   </div>
+   <div class="pg-slide"><img src="assets/cover-b1-300.jpg" alt="Guilt-Free Cravings cover" draggable="false"></div>
+   <div class="pg-slide"><img src="assets/cover-b2-300.jpg" alt="Eat More, Weigh Less cover" draggable="false"></div>
+   <div class="pg-slide"><img src="assets/cover-b3-300.jpg" alt="Beat the Bloat cover" draggable="false"></div>
    <div class="stage-badge">53%<br>OFF</div>
    <div class="stage-note">Your complete digital cookbook collection</div>
-  </div>
+   </div>
+   <div class="pg-thumbs">
+   <button class="pg-arrow pg-prev" type="button" aria-label="Previous slide">&#8249;</button>
+   <div class="pg-thumb-row">
+   <button class="pg-thumb active" type="button" aria-label="Show image 1: All three cookbooks"><img src="assets/cover-bundle.jpg" alt="" draggable="false"></button>
+   <button class="pg-thumb" type="button" aria-label="Show image 2: Guilt-Free Cravings cover"><img src="assets/cover-b1-300.jpg" alt="" draggable="false"></button>
+   <button class="pg-thumb" type="button" aria-label="Show image 3: Eat More, Weigh Less cover"><img src="assets/cover-b2-300.jpg" alt="" draggable="false"></button>
+   <button class="pg-thumb" type="button" aria-label="Show image 4: Beat the Bloat cover"><img src="assets/cover-b3-300.jpg" alt="" draggable="false"></button>
+   </div>
+   <button class="pg-arrow pg-next" type="button" aria-label="Next slide">&#8250;</button>
+   </div></div>
   <div class="hero-copy">
    <a class="hero-rating" href="#reviews"><span class="hero-avatars"><img src="assets/reviews/avatar-22.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-23.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-24.jpg" alt="" loading="lazy"><img src="assets/reviews/avatar-26.jpg" alt="" loading="lazy"></span><span class="stars">★★★★★</span><span><strong>5.0</strong> · 45 reader reviews</span></a>
    <div class="eyebrow">A more delicious everyday</div>
@@ -650,6 +683,27 @@ makeCarousel('reviewCarousel','review-slide','revDots','revPrev','revNext',6000)
   cta.href=b.dataset.href;
   cta.innerHTML=b.dataset.label+' <span class="btn-price">'+b.dataset.price+'</span> \u2192';
  });
+})();
+</script>
+
+<script>
+(function(){
+  document.querySelectorAll('.prod-gallery').forEach(function(g){
+    var slides=g.querySelectorAll('.pg-slide'), thumbs=g.querySelectorAll('.pg-thumb'), cur=0;
+    function go(i){ cur=(i+slides.length)%slides.length;
+      slides.forEach(function(s,j){s.classList.toggle('active',j===cur)});
+      thumbs.forEach(function(t,j){t.classList.toggle('active',j===cur);t.setAttribute('aria-current',j===cur?'true':'false')});
+    }
+    thumbs.forEach(function(t,j){t.addEventListener('click',function(){go(j)})});
+    var prev=g.querySelector('.pg-prev'), next=g.querySelector('.pg-next');
+    if(prev) prev.addEventListener('click',function(){go(cur-1)});
+    if(next) next.addEventListener('click',function(){go(cur+1)});
+    var main=g.querySelector('.pg-main'), sx=null, sy=null;
+    main.addEventListener('pointerdown',function(e){sx=e.clientX;sy=e.clientY});
+    main.addEventListener('pointerup',function(e){if(sx===null)return;var dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){go(cur+(dx<0?1:-1))}sx=sy=null});
+    main.addEventListener('pointercancel',function(){sx=sy=null});
+    go(0);
+  });
 })();
 </script>
 </body>

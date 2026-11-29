@@ -208,6 +208,23 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
  .stage-badge{width:64px;height:64px;font-size:12px}
  .ticker-track span{font-size:12px}.hero-copy{order:2}.single-stage,.book-stage{order:1}
 }
+
+/* --- Resilia-style product gallery --- */
+.prod-gallery{max-width:520px;width:100%;margin-inline:auto;min-width:0}
+.single-stage.prod-gallery,.book-stage.prod-gallery{display:block;min-height:0}
+.pg-main{position:relative;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:#f5f7f0;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pg-slide{position:absolute;inset:0;opacity:0;transition:opacity .35s ease;pointer-events:none}
+.pg-slide.active{opacity:1;pointer-events:auto}
+.prod-gallery .pg-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.pg-slide.fan{display:flex;align-items:center;justify-content:center}
+.pg-thumbs{display:flex;align-items:center;gap:6px;margin-top:10px}
+.pg-arrow{flex:0 0 30px;width:30px;height:30px;border:0;background:transparent;color:#1d4a2e;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0}
+.pg-arrow:hover{color:#0e8a5f}
+.pg-thumb-row{display:flex;gap:6px;flex:1;min-width:0}
+.pg-thumb{flex:1;min-width:0;aspect-ratio:1/1;border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;cursor:pointer;background:#f5f7f0}
+.prod-gallery .pg-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pg-thumb.active{border-color:#1d4a2e}
+@media(max-width:680px){.prod-gallery{max-width:420px}.pg-arrow{flex-basis:26px;width:26px;height:26px;font-size:20px}}
 </style>
 </head>
 <body>
@@ -242,12 +259,27 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
    <div class="micro"><span class="nw">✓ Instant PDF download</span> <span class="nw">✓ 30-day money-back guarantee</span> <span class="nw">✓ No PayPal account needed</span></div>
    <div class="pay-marks"><span class="nw">Secure checkout with PayPal ·</span> <span class="nw">Visa ·</span> <span class="nw">Mastercard ·</span> <span class="nw">American Express — all accepted</span></div>
   </div>
-  <div class="single-stage" aria-label="Guilt-Free Cravings cookbook cover">
-   <div class="stage-blob"></div>
-   <img src="assets/cover-480.jpg" alt="Guilt-Free Cravings cover" width="480" height="512" fetchpriority="high">
+  <div class="single-stage prod-gallery" aria-label="Guilt-Free Cravings cookbook cover">
+   <div class="pg-main">
+   <div class="pg-slide active"><img src="assets/cover-480.jpg" alt="Guilt-Free Cravings cover" draggable="false" fetchpriority="high"></div>
+   <div class="pg-slide"><img src="assets/gallery-b1-brownies.webp" alt="Midnight Fudge Brownies" draggable="false"></div>
+   <div class="pg-slide"><img src="assets/gallery-b1-cheesecake-bars.webp" alt="Raspberry Swirl Cheesecake Bars" draggable="false"></div>
+   <div class="pg-slide"><img src="assets/gallery-b1-oat-cookies.webp" alt="Chewy Oat Chocolate Chip Cookies" draggable="false"></div>
+   <div class="pg-slide"><img src="assets/gallery-b1-nice-cream.webp" alt="Banana Peanut Butter Nice Cream" draggable="false"></div>
    <div class="stage-badge">50%<br>OFF</div>
    <div class="stage-note">120 recipes · Zero refined sugar</div>
-  </div>
+   </div>
+   <div class="pg-thumbs">
+   <button class="pg-arrow pg-prev" type="button" aria-label="Previous slide">&#8249;</button>
+   <div class="pg-thumb-row">
+   <button class="pg-thumb active" type="button" aria-label="Show image 1: Guilt-Free Cravings cover"><img src="assets/cover-480.jpg" alt="" draggable="false"></button>
+   <button class="pg-thumb" type="button" aria-label="Show image 2: Midnight Fudge Brownies"><img src="assets/gallery-b1-brownies.webp" alt="" draggable="false"></button>
+   <button class="pg-thumb" type="button" aria-label="Show image 3: Raspberry Swirl Cheesecake Bars"><img src="assets/gallery-b1-cheesecake-bars.webp" alt="" draggable="false"></button>
+   <button class="pg-thumb" type="button" aria-label="Show image 4: Chewy Oat Chocolate Chip Cookies"><img src="assets/gallery-b1-oat-cookies.webp" alt="" draggable="false"></button>
+   <button class="pg-thumb" type="button" aria-label="Show image 5: Banana Peanut Butter Nice Cream"><img src="assets/gallery-b1-nice-cream.webp" alt="" draggable="false"></button>
+   </div>
+   <button class="pg-arrow pg-next" type="button" aria-label="Next slide">&#8250;</button>
+   </div></div>
  </div>
 </section>
 <div class="stats"><div class="wrap stats-grid">
@@ -498,5 +530,26 @@ function makeCarousel(rootId, slideClass, dotsId, prevId, nextId, delay, countId
 makeCarousel('reviewCarousel','review-slide','revDots','revPrev','revNext',6000,'revCount');
 </script>
 <script>/* Offer countdown: 12h per visitor (localStorage offer_end; resets when expired) */(function(){var K="offer_end",end=0;try{end=+localStorage.getItem(K)||0;}catch(e){}if(!end||end<Date.now()){end=Date.now()+12*36e5;try{localStorage.setItem(K,String(end));}catch(e){}}function p(n){return String(n).padStart(2,"0");}function tick(){var d=end-Date.now();var h=0,m=0,s=0;if(d>0){h=Math.floor(d/36e5);m=Math.floor(d%36e5/6e4);s=Math.floor(d%6e4/1e3);}var v=p(h)+":"+p(m)+":"+p(s);document.querySelectorAll(".cd").forEach(function(e){e.textContent=v;});document.querySelectorAll(".cd-t").forEach(function(e){e.textContent=v;});}tick();setInterval(tick,1000);})();</script>
+
+<script>
+(function(){
+  document.querySelectorAll('.prod-gallery').forEach(function(g){
+    var slides=g.querySelectorAll('.pg-slide'), thumbs=g.querySelectorAll('.pg-thumb'), cur=0;
+    function go(i){ cur=(i+slides.length)%slides.length;
+      slides.forEach(function(s,j){s.classList.toggle('active',j===cur)});
+      thumbs.forEach(function(t,j){t.classList.toggle('active',j===cur);t.setAttribute('aria-current',j===cur?'true':'false')});
+    }
+    thumbs.forEach(function(t,j){t.addEventListener('click',function(){go(j)})});
+    var prev=g.querySelector('.pg-prev'), next=g.querySelector('.pg-next');
+    if(prev) prev.addEventListener('click',function(){go(cur-1)});
+    if(next) next.addEventListener('click',function(){go(cur+1)});
+    var main=g.querySelector('.pg-main'), sx=null, sy=null;
+    main.addEventListener('pointerdown',function(e){sx=e.clientX;sy=e.clientY});
+    main.addEventListener('pointerup',function(e){if(sx===null)return;var dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){go(cur+(dx<0?1:-1))}sx=sy=null});
+    main.addEventListener('pointercancel',function(){sx=sy=null});
+    go(0);
+  });
+})();
+</script>
 </body>
 </html>
