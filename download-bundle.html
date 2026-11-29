@@ -20,19 +20,19 @@
 <link rel="canonical" href="https://cravbook.com/download-bundle.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
   .thanks { padding: 64px 0 80px; }
   .thanks-box {
-    background: #eef4ea; border: 2px solid var(--green);
+    background: var(--mint); border: 2px solid var(--green);
     border-radius: var(--radius); padding: 2rem;
     max-width: 640px; margin: 0 auto; text-align: center;
   }
   .thanks-box h1 { font-size: 2rem; margin-bottom: .4rem; }
   .thanks-box .order-line { color: var(--muted); font-size: .95rem; margin-bottom: 1.2rem; }
   .thanks-book { display: flex; gap: 1.2rem; align-items: center; text-align: left; margin: 1.2rem 0; }
-  .thanks-book img { width: 110px; border-radius: 10px; box-shadow: 0 8px 22px rgba(30,61,43,.2); }
+  .thanks-book img { width: 110px; border-radius: 10px; box-shadow: 0 8px 22px rgba(29,74,46,.2); }
   .thanks-book h2 { font-size: 1.2rem; margin-bottom: .2rem; }
   .thanks-book p { color: var(--muted); font-size: .95rem; }
   .thanks-box .btn-big { width: 100%; margin: .8rem 0 .4rem; }
@@ -49,18 +49,17 @@
     border: 4px solid #e2e8df; border-top-color: var(--green); animation: spin .8s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
   .key-form { display: flex; gap: .6rem; max-width: 460px; margin: 1.2rem auto 0; }
-  .key-form input { flex: 1; padding: .7rem .9rem; border: 1px solid #cfd8cc; border-radius: 10px; font-size: 1rem; }
+  .key-form input { flex: 1; min-width: 0; padding: .7rem .9rem; border: 1px solid #cfd8cc; border-radius: 10px; font-size: 1rem; }
   .key-err { display: none; color: #b3261e; font-weight: 700; margin-top: .8rem; }
   .key-err.on { display: block; }
 </style>
 </head>
 <body>
-<div class="announcement" style="background:#315d45;color:#fff;text-align:center;padding:9px 16px;font-size:12px;letter-spacing:.08em">LIMITED-TIME OFFER · ENDS IN <span class="cd" style="font-variant-numeric:tabular-nums">12:00:00</span></div>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/">Crav<span>Book</span></a>
-    <a class="btn btn-small" href="complete-collection.html">Get the Complete Kitchen — All 3 Books — $39.99</a>
+    <a class="brand" href="/">Crav<span>Book.</span></a>
+    <a class="btn btn-small" href="/">Browse the shop</a>
   </div>
 </header>
 
@@ -76,7 +75,7 @@
 
       <div class="state" id="stateUnlocked">
         <div class="thanks-box">
-          <h1>Thank you! Your book is ready.</h1>
+          <h1>Thank you! Your books are ready.</h1>
           <p class="order-line" id="order-line" hidden>Order ID: <strong id="order-id"></strong></p>
           <div class="thanks-book">
             <img src="assets/cover-bundle.jpg" alt="Cover of CravBook: Complete Kitchen — All 3 Books" width="260" height="277">
@@ -91,16 +90,16 @@
         <p class="thanks-note" id="startedNote2" hidden>Download has started 🎉</p>
         <a class="btn btn-big" id="dlBtn3" href="#" download>Download Beat the Bloat (PDF)</a>
         <p class="thanks-note" id="startedNote3" hidden>Download has started 🎉</p>
-          <p class="thanks-note">Save the PDF to your device now — this is your copy to keep.</p>
+          <p class="thanks-note">Save the PDFs to your device now — these are yours to keep.</p>
           <ol class="thanks-steps">
-            <li><strong>Download</strong> the PDF above.</li>
+            <li><strong>Download</strong> the PDFs above.</li>
             <li><strong>Open it</strong> on any phone, tablet or computer.</li>
             <li><strong>Start cooking</strong> — pick a book and start cooking tonight.</li>
           </ol>
           <div style="margin-top:1.4rem;border-top:1px solid #d9e0d5;padding-top:1.2rem;text-align:left;">
-           <p style="margin:0 0 .4rem;"><strong>More from CravBook</strong></p>
-           <p style="color:var(--muted);font-size:.95rem;margin:0 0 .8rem;">Two more cookbooks are waiting — browse the collection and find your next favourite.</p>
-           <a class="btn" href="/#cookbooks">Browse the other books</a>
+           <p style="margin:0 0 .4rem;"><strong>Your complete collection is ready</strong></p>
+           <p style="color:var(--muted);font-size:.95rem;margin:0 0 .8rem;">All 3 books — Guilt-Free Cravings, Eat More, Weigh Less and Beat the Bloat — 240 recipes in total. They're yours to keep.</p>
+           <a class="btn" href="/">Browse the shop</a>
           </div>
         </div>
       </div>
@@ -244,6 +243,5 @@ CONFIG.FILES.forEach(function(f){
   }catch(e){}
 })();
 </script>
-<script>/* Offer countdown: 12h per visitor (localStorage offer_end; resets when expired) */(function(){var K="offer_end",end=0;try{end=+localStorage.getItem(K)||0;}catch(e){}if(!end||end<Date.now()){end=Date.now()+12*36e5;try{localStorage.setItem(K,String(end));}catch(e){}}function p(n){return String(n).padStart(2,"0");}function tick(){var d=end-Date.now();var h=0,m=0,s=0;if(d>0){h=Math.floor(d/36e5);m=Math.floor(d%36e5/6e4);s=Math.floor(d%6e4/1e3);}var v=p(h)+":"+p(m)+":"+p(s);document.querySelectorAll(".cd").forEach(function(e){e.textContent=v;});document.querySelectorAll(".cd-t").forEach(function(e){e.textContent=v;});}tick();setInterval(tick,1000);})();</script>
 </body>
 </html>
