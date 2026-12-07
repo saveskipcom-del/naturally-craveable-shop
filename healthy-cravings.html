@@ -256,6 +256,11 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
 .hero-acc summary::-webkit-details-marker{display:none}
 .hero-acc summary span{color:#0e8a5f;font-weight:800}
 .hero-acc p{margin:8px 0 2px;font-size:13.5px;line-height:1.6;color:var(--muted)}
+
+.pay-icons{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.pay-icons .pi{display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:48px;padding:0 8px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 3px #26382d14}
+.pay-icons .pi.dark{background:#000;border-color:#000}
+@media(max-width:680px){.pay-icons{justify-content:center}}
 </style>
 </head>
 <body>
@@ -303,6 +308,12 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
    </div>
    <div class="micro"><span class="nw">✓ Instant PDF download</span> <span class="nw">✓ 30-day money-back guarantee</span> <span class="nw">✓ No PayPal account needed</span></div>
    <div class="pay-marks"><span class="nw">Secure checkout with PayPal ·</span> <span class="nw">Visa ·</span> <span class="nw">Mastercard ·</span> <span class="nw">American Express — all accepted</span></div>
+   <div class="pay-icons" aria-label="Accepted payments: Visa, Mastercard, Apple Pay, PayPal">
+<span class="pi"><svg width="38" height="14" viewBox="0 0 38 14" role="img" aria-label="Visa"><text x="19" y="11.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" font-style="italic" letter-spacing="1" fill="#1a1f71">VISA</text></svg></span>
+<span class="pi"><svg width="34" height="20" viewBox="0 0 34 20" role="img" aria-label="Mastercard"><circle cx="13" cy="10" r="8" fill="#eb001b"/><circle cx="21" cy="10" r="8" fill="#f79e1b" fill-opacity="0.85"/></svg></span>
+<span class="pi dark"><svg width="44" height="16" viewBox="0 0 44 16" role="img" aria-label="Apple Pay"><path fill="#fff" d="M10.2 3.1c-.5.6-1.3 1-2 1-.1-.8.3-1.6.7-2.1.5-.6 1.3-1 2-1 .1.8-.2 1.6-.7 2.1zm.6 1.2c-1.1-.1-2 .6-2.5.6-.5 0-1.4-.6-2.3-.6C4.8 4.3 3.7 5 3 6.2c-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6s1.5.6 2.6.6c1.1 0 1.8-1 2.4-1.9.8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3.2 0-2 1.6-2.9 1.7-3-.9-1.4-2.4-1.5-2.9-1.5z" transform="scale(0.92) translate(0.5,0.5)"/><text x="19" y="12.5" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="600" fill="#fff">Pay</text></svg></span>
+<span class="pi"><svg width="52" height="14" viewBox="0 0 52 14" role="img" aria-label="PayPal"><text x="26" y="11.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="800" font-style="italic"><tspan fill="#003087">Pay</tspan><tspan fill="#009cde">Pal</tspan></text></svg></span>
+</div>
   </div>
   <div class="single-stage prod-gallery" aria-label="Guilt-Free Cravings cookbook cover">
    <div class="pg-main">
