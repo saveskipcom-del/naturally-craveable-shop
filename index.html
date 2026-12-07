@@ -312,6 +312,37 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
 .prod-gallery .pg-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .pg-thumb.active{border-color:#1d4a2e}
 @media(max-width:680px){.prod-gallery{max-width:420px}.pg-arrow{flex-basis:26px;width:26px;height:26px;font-size:20px}}
+
+/* --- Free-bonus gift ladder (Resilia-style) --- */
+.gift-ladder{margin-top:14px;border:1.5px dashed #2e9e6b;border-radius:14px;padding:12px 14px;background:#f5f7f0;text-align:left}
+.gift-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.gift-title{font-weight:800;font-size:13px;letter-spacing:.05em;color:var(--green)}
+.gift-state{font-size:10.5px;font-weight:800;letter-spacing:.05em;background:#0e8a5f;color:#fff;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.gift-ladder.locked .gift-state{background:#8a958c}
+.gift-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gift-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:2px}
+.gift-card strong{font-size:13.5px;line-height:1.25;color:var(--green);padding-right:34px}
+.gift-card small{font-size:11.5px;color:var(--muted);line-height:1.35}
+.gift-free{font-size:11px;font-weight:800;color:#0e8a5f;letter-spacing:.06em;margin-top:4px}
+.gift-lock{position:absolute;top:10px;right:10px;font-size:15px}
+.gift-ladder.locked .gift-card{filter:grayscale(.85);opacity:.62}
+.gift-ladder.locked .gift-free{color:#8a958c}
+.gift-note{margin-top:10px;font-size:12.5px;line-height:1.45;color:#33513f}
+.gift-note .x{color:#c0392b;font-weight:800}
+.gift-note .ok{color:#0e8a5f;font-weight:800}
+.gift-note a{color:var(--green);font-weight:800;text-decoration:underline}
+.gift-seal{position:absolute;top:14px;left:2%;z-index:4;background:#0e8a5f;color:#fff;font-weight:800;font-size:12px;line-height:1.15;text-align:center;border-radius:12px;padding:9px 11px;transform:rotate(-7deg);box-shadow:var(--shadow);letter-spacing:.04em}
+@media(max-width:680px){.gift-seal{font-size:10.5px;padding:7px 9px}.gift-card strong{font-size:12.5px}}
+.hero-copy .gift-ladder{order:6;width:100%}
+.delivery-line{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-top:14px}
+.delivery-line .dot{flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:#0e8a5f;box-shadow:0 0 0 3px #0e8a5f2b}
+.hero-acc{margin-top:18px;text-align:left}
+.hero-acc details{border-top:1px solid var(--line);padding:12px 2px}
+.hero-acc details:last-child{border-bottom:1px solid var(--line)}
+.hero-acc summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--green);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.hero-acc summary::-webkit-details-marker{display:none}
+.hero-acc summary span{color:#0e8a5f;font-weight:800}
+.hero-acc p{margin:8px 0 2px;font-size:13.5px;line-height:1.6;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -333,6 +364,7 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
    <div class="pg-slide"><img src="assets/cover-b1-300.jpg" alt="Guilt-Free Cravings cover" draggable="false"></div>
    <div class="pg-slide"><img src="assets/cover-b2-300.jpg" alt="Eat More, Weigh Less cover" draggable="false"></div>
    <div class="pg-slide"><img src="assets/cover-b3-300.jpg" alt="Beat the Bloat cover" draggable="false"></div>
+   <div class="gift-seal">2 FREE<br>BONUSES</div>
    <div class="stage-badge">53%<br>OFF</div>
    <div class="stage-note">Your complete digital cookbook collection</div>
    </div>
@@ -358,10 +390,18 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
     <span><i>✓</i>A photo with every recipe</span>
    </div>
    <div class="bundle-select" id="bundleSelect">
-    <button type="button" class="bundle-opt selected" data-price="$39.99" data-label="GET ALL 3 COOKBOOKS" data-href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ"><span class="opt-badge">MOST POPULAR</span><img src="assets/cover-bundle.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Complete Kitchen — All 3 Books</span><span class="opt-meta">240 recipes · 693 pages · Save $44.98</span></span><span class="opt-price">$39.99 <del>$84.97</del></span></button>
-    <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/Q8X7HRHX2LJ66"><img src="assets/cover-b1-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Guilt-Free Cravings</span><span class="opt-meta">120 recipes · 328 pages</span></span><span class="opt-price">$19.99 <del>$39.99</del></span></button>
-    <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/PRGD3P6BX3P6C"><img src="assets/cover-b2-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Eat More, Weigh Less</span><span class="opt-meta">60 recipes · 221 pages</span></span><span class="opt-price">$19.99 <del>$24.99</del></span></button>
-    <button type="button" class="bundle-opt" data-price="$24.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/SFBT26YZYEHNY"><img src="assets/cover-b3-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Beat the Bloat</span><span class="opt-meta">60 recipes · 144 pages</span></span><span class="opt-price">$24.99 <del>$29.99</del></span></button>
+    <button type="button" class="bundle-opt selected" data-price="$39.99" data-label="GET ALL 3 COOKBOOKS" data-href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ"><span class="opt-badge">MOST POPULAR</span><img src="assets/cover-bundle.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Complete Kitchen — All 3 Books</span><span class="opt-meta">240 recipes · $13.33/book · 17¢/recipe · Save $44.98</span></span><span class="opt-price">$39.99 <del>$84.97</del></span></button>
+    <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/Q8X7HRHX2LJ66"><img src="assets/cover-b1-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Guilt-Free Cravings</span><span class="opt-meta">120 recipes · 328 pages · 17¢/recipe</span></span><span class="opt-price">$19.99 <del>$39.99</del></span></button>
+    <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/PRGD3P6BX3P6C"><img src="assets/cover-b2-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Eat More, Weigh Less</span><span class="opt-meta">60 recipes · 221 pages · 33¢/recipe</span></span><span class="opt-price">$19.99 <del>$24.99</del></span></button>
+    <button type="button" class="bundle-opt" data-price="$24.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/SFBT26YZYEHNY"><img src="assets/cover-b3-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Beat the Bloat</span><span class="opt-meta">60 recipes · 144 pages · 42¢/recipe</span></span><span class="opt-price">$24.99 <del>$29.99</del></span></button>
+   </div>
+   <div class="gift-ladder" id="giftLadder">
+    <div class="gift-head"><span class="gift-title">🎁 2 FREE BONUSES</span><span class="gift-state" id="giftState">UNLOCKED ✓</span></div>
+    <div class="gift-row">
+     <div class="gift-card"><span class="gift-lock">🔓</span><strong>7-Day Craveable Meal Plan</strong><small>11 pages · a week of meals + shopping lists done for you</small><span class="gift-free">FREE</span></div>
+     <div class="gift-card"><span class="gift-lock">🔓</span><strong>Healthy Swaps Cheat Sheet</strong><small>6 pages · the swaps behind every recipe, print &amp; pin it up</small><span class="gift-free">FREE</span></div>
+    </div>
+    <div class="gift-note" id="giftNote"><span class="ok">✓</span> Included free with Complete Kitchen — delivered with your books, yours to keep.</div>
    </div>
    <div class="delivery"><span class="dot"></span><span class="delivery-text">Instant download — your PDFs are ready seconds after payment</span></div>
    <a class="btn btn-hero" id="heroCta" href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ">GET ALL 3 COOKBOOKS <span class="btn-price">$39.99</span> →</a>
@@ -370,6 +410,7 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
    <div class="pay-marks">Visa · Mastercard · American Express · PayPal — all accepted</div>
    <div class="hero-acc">
     <details><summary>What's inside the collection?<span>+</span></summary><p>All three cookbooks — Guilt-Free Cravings (120 recipes), Eat More, Weigh Less (60 recipes) and Beat the Bloat (60 recipes). 240 recipes across 693 pages, with meal plans, shopping lists and a photo for every recipe.</p></details>
+    <details><summary>What are the 2 free bonuses?<span>+</span></summary><p>Complete Kitchen (all 3 books) includes two extra PDFs free: the 7-Day Craveable Meal Plan with shopping lists, and the Healthy Swaps Cheat Sheet. They download together with your books.</p></details>
     <details><summary>How do I get my cookbooks?<span>+</span></summary><p>Right after payment you land on your private download page and your PDFs unlock automatically. They open on any phone, tablet or computer — and you can print any recipe.</p></details>
     <details><summary>What if it's not for me?<span>+</span></summary><p>Every purchase is covered by a 30-day money-back guarantee. Email us within 30 days and we'll refund you — no questions asked.</p></details>
    </div>
@@ -700,6 +741,32 @@ makeCarousel('reviewCarousel','review-slide','revDots','revPrev','revNext',6000)
     main.addEventListener('pointercancel',function(){sx=sy=null});
     go(0);
   });
+})();
+</script>
+
+<script>
+(function(){
+  // Order-today delivery line with the visitor's real date
+  var d=new Date();
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var label='Order today, '+days[d.getDay()]+' '+months[d.getMonth()]+' '+d.getDate()+' — cooking tonight. Instant download, ready seconds after payment.';
+  document.querySelectorAll('.delivery-text,.delivery-line .delivery-text').forEach(function(e){e.textContent=label;});
+  // Gift ladder follows the bundle selection (homepage)
+  var sel=document.getElementById('bundleSelect'), lad=document.getElementById('giftLadder');
+  if(sel&&lad){
+    var state=document.getElementById('giftState'), note=document.getElementById('giftNote');
+    var unlockedNote='<span class="ok">\u2713</span> Included free with Complete Kitchen — delivered with your books, yours to keep.';
+    var lockedNote='<span class="x">\u2717</span> Not included with a single book. Choose <strong>Complete Kitchen — All 3 Books</strong> above to unlock both bonuses free.';
+    sel.addEventListener('click',function(e){
+      var b=e.target.closest('.bundle-opt'); if(!b) return;
+      var isBundle=b.dataset.href.indexOf('B35Z26F97JPWQ')>-1;
+      lad.classList.toggle('locked',!isBundle);
+      state.textContent=isBundle?'UNLOCKED \u2713':'COLLECTION ONLY';
+      note.innerHTML=isBundle?unlockedNote:lockedNote;
+      lad.querySelectorAll('.gift-lock').forEach(function(l){l.textContent=isBundle?'\uD83D\uDD13':'\uD83D\uDD12';});
+    });
+  }
 })();
 </script>
 </body>
