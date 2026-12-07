@@ -282,6 +282,7 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
  .hero-copy>p{order:4}
  .hero-copy .chip-grid{order:5;width:100%}
  .hero-copy .bundle-select{order:6;width:100%}
+ .hero-copy .bf-countdown{order:6;width:100%}
  .hero-copy .delivery{order:7;width:100%}
  .hero-copy #heroCta{order:8}
  .hero-copy .micro{order:9}
@@ -349,6 +350,8 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
 .pay-icons .pi{display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:48px;padding:0 8px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 3px #26382d14}
 .pay-icons .pi.dark{background:#000;border-color:#000}
 @media(max-width:680px){.pay-icons{justify-content:center}}
+   .bf-countdown{margin:0 0 12px;background:linear-gradient(180deg,#eecf85,#d9ad55);border:1px solid #c69a45;border-radius:8px;padding:7px 10px;text-align:center;box-shadow:0 2px 6px rgba(160,120,40,.22)}
+   .bf-countdown span{font-size:13px;font-weight:800;letter-spacing:.04em;color:#1e3a2d}
 </style>
 </head>
 <body>
@@ -395,7 +398,8 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
     <span><i>✓</i>30-day guarantee</span>
     <span><i>✓</i>A photo with every recipe</span>
    </div>
-   <div class="bundle-select" id="bundleSelect">
+   <div class="bf-countdown"><span>🔥 LIMITED-TIME OFFER - <span class="cd-t">00:05:00</span></span></div>
+    <div class="bundle-select" id="bundleSelect">
     <button type="button" class="bundle-opt selected" data-price="$39.99" data-label="GET ALL 3 COOKBOOKS" data-href="https://www.paypal.com/ncp/payment/B35Z26F97JPWQ"><span class="opt-badge">MOST POPULAR</span><img src="assets/cover-bundle.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Complete Kitchen — All 3 Books</span><span class="opt-meta">240 recipes · $13.33/book · 17¢/recipe · Save $24.98</span></span><span class="opt-price">$39.99 <del>$64.97</del></span></button>
     <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/Q8X7HRHX2LJ66"><img src="assets/cover-b1-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Guilt-Free Cravings</span><span class="opt-meta">120 recipes · 328 pages · 17¢/recipe</span></span><span class="opt-price">$19.99 <del>$39.99</del></span></button>
     <button type="button" class="bundle-opt" data-price="$19.99" data-label="BUY NOW" data-href="https://www.paypal.com/ncp/payment/PRGD3P6BX3P6C"><img src="assets/cover-b2-300.jpg" alt="" loading="lazy"><span class="opt-text"><span class="opt-name">Eat More, Weigh Less</span><span class="opt-meta">60 recipes · 221 pages · 33¢/recipe</span></span><span class="opt-price">$19.99 <del>$24.99</del></span></button>
@@ -802,7 +806,7 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
 </section>
 </main>
 <footer><div class="wrap footer-row"><div><a class="logo" href="https://cravbook.com/" style="color:#fff">Crav<span style="color:#b8cdb8">Book.</span></a><p>Eat what you crave. Feel good after.</p></div><div class="footer-links"><a href="#cookbooks">Cookbooks</a><a href="https://cravbook.com/healthy-cravings.html">Guilt-Free Cravings</a><a href="https://cravbook.com/everyday-weight-loss-kitchen.html">Eat More, Weigh Less</a><a href="https://cravbook.com/gut-debloat-reset.html">Beat the Bloat</a><a href="https://cravbook.com/complete-collection.html">Complete Kitchen — All 3 Books</a><a href="#faq">FAQ</a><a href="mailto:wellnessherbsmoothies@gmail.com">Contact</a><a href="https://www.instagram.com/naturallycraveable/">Instagram</a><a href="https://www.facebook.com/1446577765208772">Facebook</a><a href="https://cravbook.com/about.html">About</a><a href="https://cravbook.com/privacy.html">Privacy</a><a href="https://cravbook.com/terms.html">Terms</a><a href="https://cravbook.com/refund-policy.html">Refund Policy</a></div></div></footer>
-<div class="mobile-buy" id="mobileBuy"><div><small>COMPLETE KITCHEN · SAVE $24.98 · ENDS IN <span class="cd" style="font-variant-numeric:tabular-nums">00:05:00</span></small><span class="mini-price">$39.99</span><small class="mb-micro">✓ Instant PDF download ✓ 30-day money-back guarantee ✓ No PayPal account needed</small></div><a class="btn" href="#bundle">GET ALL 3</a></div>
+<div class="mobile-buy" id="mobileBuy"><div><small>COMPLETE KITCHEN · SAVE $24.98 · ENDS IN <span class="cd" style="font-variant-numeric:tabular-nums">00:05:00</span></small><span class="mini-price">$39.99</span></div><a class="btn" href="#bundle">GET ALL 3</a></div>
 <script>
 document.querySelectorAll('.faq-q').forEach(button=>button.addEventListener('click',()=>{
  const item=button.closest('.faq-item'); item.classList.toggle('open');
@@ -835,7 +839,7 @@ function makeCarousel(rootId, slideClass, dotsId, prevId, nextId, delay){
 }
 makeCarousel('reviewCarousel','review-slide','revDots','revPrev','revNext',6000);
 </script>
-<script>/* Offer countdown: 5 minutes per visitor (localStorage offer_end_5m; resets when expired) */(function(){var K="offer_end_5m",end=0;try{end=+localStorage.getItem(K)||0;}catch(e){}if(!end||end<Date.now()){end=Date.now()+5*60e3;try{localStorage.setItem(K,String(end));}catch(e){}}function p(n){return String(n).padStart(2,"0");}function tick(){var d=end-Date.now();if(d<=0){end=Date.now()+5*60e3;try{localStorage.setItem(K,String(end));}catch(e){}d=end-Date.now();}var h=0,m=0,s=0;if(d>0){h=Math.floor(d/36e5);m=Math.floor(d%36e5/6e4);s=Math.floor(d%6e4/1e3);}var v=p(h)+":"+p(m)+":"+p(s);document.querySelectorAll(".cd").forEach(function(e){e.textContent=v;});}tick();setInterval(tick,1000);})();</script>
+<script>/* Offer countdown: 5 minutes per visitor (localStorage offer_end_5m; resets when expired) */(function(){var K="offer_end_5m",end=0;try{end=+localStorage.getItem(K)||0;}catch(e){}if(!end||end<Date.now()){end=Date.now()+5*60e3;try{localStorage.setItem(K,String(end));}catch(e){}}function p(n){return String(n).padStart(2,"0");}function tick(){var d=end-Date.now();if(d<=0){end=Date.now()+5*60e3;try{localStorage.setItem(K,String(end));}catch(e){}d=end-Date.now();}var h=0,m=0,s=0;if(d>0){h=Math.floor(d/36e5);m=Math.floor(d%36e5/6e4);s=Math.floor(d%6e4/1e3);}var v=p(h)+":"+p(m)+":"+p(s);document.querySelectorAll(".cd,.cd-t").forEach(function(e){e.textContent=v;});}tick();setInterval(tick,1000);})();</script>
 
 <script>
 (function(){
