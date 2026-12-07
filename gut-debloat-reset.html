@@ -545,6 +545,8 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
 .vt-meta{position:absolute;left:18px;bottom:16px;color:#fff;pointer-events:none}
 .vt-stars{color:#ffc53d;font-size:16px;letter-spacing:3px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
 .vt-card.playing .vt-play,.vt-card.playing .vt-shade,.vt-card.playing .vt-meta{display:none}
+.vt-mute{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,20,20,.55);color:#fff;font-size:18px;cursor:pointer;backdrop-filter:blur(3px);z-index:3}
+.vt-mute:hover{background:rgba(29,74,46,.85)}
 @media(max-width:680px){.vt-sec{padding:52px 0 56px}.vt-arrow{width:44px;height:44px}}
 </style>
   <div class="vt-wrap">
@@ -563,42 +565,49 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
         <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637023227935_gwr_video_mvp.mp4" poster="assets/vt-poster-7.jpg" preload="none" playsinline></video>
         <div class="vt-shade"></div>
         <button class="vt-play" aria-label="Play video review 7">&#9654;</button>
-        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
-      </div>
-      <div class="vt-card">
-        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637079389447_gwr_video_mvp.mp4" poster="assets/vt-poster-1.jpg" preload="none" playsinline></video>
-        <div class="vt-shade"></div>
-        <button class="vt-play" aria-label="Play video review 1">&#9654;</button>
-        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
-      </div>
-      <div class="vt-card">
-        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637126929428_gwr_video_mvp.mp4" poster="assets/vt-poster-2.jpg" preload="none" playsinline></video>
-        <div class="vt-shade"></div>
-        <button class="vt-play" aria-label="Play video review 2">&#9654;</button>
-        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
-      </div>
-      <div class="vt-card">
-        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637174512316_gwr_video_mvp.mp4" poster="assets/vt-poster-3.jpg" preload="none" playsinline></video>
-        <div class="vt-shade"></div>
-        <button class="vt-play" aria-label="Play video review 3">&#9654;</button>
-        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
-      </div>
-      <div class="vt-card">
-        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637250469171_gwr_video_mvp.mp4" poster="assets/vt-poster-4.jpg" preload="none" playsinline></video>
-        <div class="vt-shade"></div>
-        <button class="vt-play" aria-label="Play video review 4">&#9654;</button>
-        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
-      </div>
-      <div class="vt-card">
-        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637321889853_gwr_video_mvp.mp4" poster="assets/vt-poster-5.jpg" preload="none" playsinline></video>
-        <div class="vt-shade"></div>
-        <button class="vt-play" aria-label="Play video review 5">&#9654;</button>
+        <button class="vt-mute" aria-label="Toggle sound">&#128263;</button>
         <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
       </div>
       <div class="vt-card">
         <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637389800168_gwr_video_mvp.mp4" poster="assets/vt-poster-6.jpg" preload="none" playsinline></video>
         <div class="vt-shade"></div>
         <button class="vt-play" aria-label="Play video review 6">&#9654;</button>
+        <button class="vt-mute" aria-label="Toggle sound">&#128263;</button>
+        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+      </div>
+      <div class="vt-card">
+        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637079389447_gwr_video_mvp.mp4" poster="assets/vt-poster-1.jpg" preload="none" playsinline></video>
+        <div class="vt-shade"></div>
+        <button class="vt-play" aria-label="Play video review 1">&#9654;</button>
+        <button class="vt-mute" aria-label="Toggle sound">&#128263;</button>
+        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+      </div>
+      <div class="vt-card">
+        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637126929428_gwr_video_mvp.mp4" poster="assets/vt-poster-2.jpg" preload="none" playsinline></video>
+        <div class="vt-shade"></div>
+        <button class="vt-play" aria-label="Play video review 2">&#9654;</button>
+        <button class="vt-mute" aria-label="Toggle sound">&#128263;</button>
+        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+      </div>
+      <div class="vt-card">
+        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637174512316_gwr_video_mvp.mp4" poster="assets/vt-poster-3.jpg" preload="none" playsinline></video>
+        <div class="vt-shade"></div>
+        <button class="vt-play" aria-label="Play video review 3">&#9654;</button>
+        <button class="vt-mute" aria-label="Toggle sound">&#128263;</button>
+        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+      </div>
+      <div class="vt-card">
+        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637250469171_gwr_video_mvp.mp4" poster="assets/vt-poster-4.jpg" preload="none" playsinline></video>
+        <div class="vt-shade"></div>
+        <button class="vt-play" aria-label="Play video review 4">&#9654;</button>
+        <button class="vt-mute" aria-label="Toggle sound">&#128263;</button>
+        <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+      </div>
+      <div class="vt-card">
+        <video src="https://pub-02de8f5b0a694e1e93b8a317d2fb13c4.r2.dev/videos/1796637321889853_gwr_video_mvp.mp4" poster="assets/vt-poster-5.jpg" preload="none" playsinline></video>
+        <div class="vt-shade"></div>
+        <button class="vt-play" aria-label="Play video review 5">&#9654;</button>
+        <button class="vt-mute" aria-label="Toggle sound">&#128263;</button>
         <div class="vt-meta"><div class="vt-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
       </div>
     </div>
@@ -612,11 +621,22 @@ footer{padding:35px 0 95px;background:#1d4a2e;color:#e6ede4}.footer-row{display:
   document.getElementById('vtNext').addEventListener('click',function(){row.scrollBy({left:step(),behavior:'smooth'});});
   row.querySelectorAll('.vt-card').forEach(function(card){
     var v=card.querySelector('video');
-    card.querySelector('.vt-play').addEventListener('click',function(){
-      row.querySelectorAll('video').forEach(function(o){if(o!==v){o.pause();o.closest('.vt-card').classList.remove('playing');o.removeAttribute('controls');}});
-      card.classList.add('playing'); v.setAttribute('controls',''); v.play();
+    var muteBtn=card.querySelector('.vt-mute');
+    v.muted=true;
+    muteBtn.addEventListener('click',function(e){
+      e.stopPropagation();
+      v.muted=!v.muted;
+      muteBtn.innerHTML=v.muted?'&#128263;':'&#128266;';
     });
-    v.addEventListener('ended',function(){card.classList.remove('playing');v.removeAttribute('controls');});
+    var play=function(){
+      row.querySelectorAll('video').forEach(function(o){if(o!==v){o.pause();o.closest('.vt-card').classList.remove('playing');}});
+      card.classList.add('playing'); v.play();
+    };
+    card.querySelector('.vt-play').addEventListener('click',play);
+    v.addEventListener('click',function(){
+      if(v.paused){play();}else{v.pause();card.classList.remove('playing');}
+    });
+    v.addEventListener('ended',function(){card.classList.remove('playing');});
   });
 })();
 </script>
